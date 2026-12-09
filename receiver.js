@@ -47,7 +47,7 @@ export async function readChunks(chunks) {
   let previous;
   let gaps = 0;
   let offset = 0;
-  for (const chunk of chunks) {
+  for await (const chunk of chunks) {
     for (const byte of chunk) {
       offset++;
       const result = decoder.push(byte);
