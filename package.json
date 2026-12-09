@@ -1,0 +1,12 @@
+{
+  "name": "tracewire",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
